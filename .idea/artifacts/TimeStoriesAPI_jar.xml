@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="TimeStoriesAPI:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/TimeStoriesAPI_jar</output-path>
+    <root id="archive" name="TimeStoriesAPI.jar">
+      <element id="module-output" name="TimeStoriesAPI" />
+    </root>
+  </artifact>
+</component>
